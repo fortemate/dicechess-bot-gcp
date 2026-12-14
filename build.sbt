@@ -32,7 +32,7 @@ credentials ++= (for {
   user = sys.env.get("GITHUB_ACTOR").filter(_.nonEmpty).getOrElse("git")
 } yield Credentials("GitHub Package Registry", "maven.pkg.github.com", user, token)).toSeq
 
-val DiceChessEngineVersion     = "0.19.2"
+val DiceChessEngineVersion     = "0.19.3"
 val DiceChessBotRuntimeVersion = "3.0.0"
 val MunitVersion               = "1.3.6"
 
