@@ -33,7 +33,7 @@ credentials ++= (for {
 } yield Credentials("GitHub Package Registry", "maven.pkg.github.com", user, token)).toSeq
 
 val DiceChessEngineVersion     = "0.19.3"
-val DiceChessBotRuntimeVersion = "3.0.0"
+val DiceChessBotRuntimeVersion = "3.1.0"
 val MunitVersion               = "1.3.6"
 
 lazy val root = (project in file("."))
