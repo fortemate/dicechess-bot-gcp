@@ -34,7 +34,7 @@ credentials ++= (for {
 
 val DiceChessEngineVersion     = "0.19.3"
 val DiceChessBotRuntimeVersion = "3.1.0"
-val MunitVersion               = "1.3.6"
+val MunitVersion               = "1.3.7"
 
 lazy val root = (project in file("."))
   .settings(
